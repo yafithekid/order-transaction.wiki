@@ -45,3 +45,25 @@ Cache-Control: no-cache
   "message": ""
 }
 ```
+
+### Example Request
+
+```
+POST /api/v1/transactions/3/resubmit_data
+Host: yafithekid-transaction.herokuapp.com
+Content-Type: application/json
+Accept: application/json
+Cache-Control: no-cache
+
+{"customer_name" : "a", "email" :"a@a.com", "address" : "a" , "phone" : "01234", "token":"token2"}
+```
+
+### Example Response
+
+```
+{
+  "status": "error",
+  "message": "Invalid customer token",
+  "code": "cuit"
+}
+```
