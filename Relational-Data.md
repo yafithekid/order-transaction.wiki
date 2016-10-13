@@ -1,6 +1,6 @@
 # Relational Data
 
-This project use SQL relational database.
+This project use SQL relational database. You can find the migration scripts [here](https://github.com/yafithekid/order-transaction/tree/master/database/migrations)
 
 The tables are as follow:
 
@@ -38,4 +38,28 @@ The tables are as follow:
 
 ### Transaction
 
+* `id`- primary key
+* `coupon_id` - integer. applied coupon. can be null. 
+* `shipping_id` - string. "nomor resi"
+* `customer_id` - integer. related customer.
+* `payment_url` - string. payment proof url. can be null if not given yet
+* `customer_name` - string
+* `phone` - string
+* `email` - string
+* `address` - string
+* `submitted` - boolean
+
+### Transaction Status
+
+* `id` - primary key
+* `transaction_id` - integer. related transaction
+* `status` - string
+* `description` - string. additional description
+
+### Transaction Products
+
+* `id` - primary key
+* `transaction_id`- integer. related transaction.
+* `product_id` - integer. related product bought.
+* `quantity` - integer. how many the product bought.
 
