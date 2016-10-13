@@ -3,7 +3,7 @@
 Get the transaction statuses of order
 
 ```
-GET /api/v1/transactions/2/status
+GET /api/v1/transactions/{transaction_id}/status
 Host: yafithekid-transaction.herokuapp.com
 Content-Type: application/json
 Accept: application/json
