@@ -10,6 +10,7 @@ Transactions
 8. [Shipped](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1-Shipped)
 9. [Received](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1-Received)
 10. [Track Shipment](https://github.com/yafithekid/order-transaction/wiki/Track-Shipment)
+11. [Transaction Status](https://github.com/yafithekid/order-transaction/wiki/Order-Transaction-Status)
 
 Images
 
