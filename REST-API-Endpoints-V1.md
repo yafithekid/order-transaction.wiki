@@ -1,3 +1,5 @@
+Transactions
+
 1. [Add Product](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1---Add-Product)
 2. [Apply Coupon](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1-Apply-Coupon)
 3. [Submit](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1-Submit)
@@ -8,6 +10,6 @@
 8. [Shipped](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1-Shipped)
 9. [Received](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1-Received)
 
-### Send Payment Proof
+Images
 
-Send the 
+1. [Upload Image](https://github.com/yafithekid/order-transaction/wiki/REST-API-V1-Image-Upload)
